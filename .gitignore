@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+inference_service/
+*.log
+.DS_Store

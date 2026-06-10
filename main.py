@@ -50,4 +50,4 @@ def predict(data: CustomerData):
 # {
 #   "prediction": "Likely to Purchase",
 #   "purchase_probability": 0.9
-# }
+# } 
